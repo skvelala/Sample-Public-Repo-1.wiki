@@ -1,3 +1,3 @@
-# Welcome to the Sample-Public-Repo-1 wiki!
+# Welcome to the Sample-Public-Repo-1!
 
-Thanks for visiting!
+Thanks for visiting!!
